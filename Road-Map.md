@@ -2,14 +2,16 @@ Here is the Morpho Road Map
 
 # V 0.6
 # Design Goals
-1. [Error Handling](https://github.com/Morpho-lang/morpho/wiki/Error-Handling)
-1. [Language Features](https://github.com/Morpho-lang/morpho/wiki/Language-Features)
-1. [Performance]
-1. [Geometry]
-1. [Interface]
-1. [Code cleaning]
-1. [Morphoview improvements]
+1. Error Handling
+1. Language Features
+1. Performance
+1. Geometry
+1. Interface
+1. Code cleaning
+1. Morphoview improvements
 
+
+***
 
 ## Error Handling
 
@@ -17,3 +19,37 @@ Here is the Morpho Road Map
 * Raising errors from within user code.
 * try...catch to handle errors from within user code
 * Improve re-entrant use of the VM with respect to errors.
+
+
+***
+## Language Features
+
+* Variadic arguments in user code such as 
+`fn foo(a,b... , option = 1)`
+where b is a variadic argument. The argument b would work like a list in user code.
+* List and Array slices using Range objects.
+* Support for Complex Numbers
+* Fix import ... for to work correctly with multiple imports.
+* Switch statements
+* Mutually recursive functions 
+* Map/table/sum
+
+
+
+***
+## Performance
+* Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
+* Use pthreads to parallelize force and energy calculations as well as offer sub-virtual machines.
+* Add slots to instances so that lookup can be done swiftly where the property is unambiguous.
+* Low-level tuning of the VM
+  * Is it advantageous to eliminate the register/constant flags and hence gain more opcodes?
+  * Are BLT, BEQ, BLE instructions beneficial?
+* Optimizer
+* * Repeated expressions
+  * Conversion of method calls to function calls where the class is unambiguous
+* Dynamically loaded packages compiled in C. Extensions should be writable with a simple morpho.h
+header file provided as part of the installation.
+* Transpile morpho functions to C and dynamically bind.
+
+
+
