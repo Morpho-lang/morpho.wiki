@@ -52,4 +52,40 @@ header file provided as part of the installation.
 * Transpile morpho functions to C and dynamically bind.
 
 
+***
 
+
+
+
+## Geometry
+* Mesh data structures needs to be rethought to provide orientation.
+* Support for multiple types of element and discretization.
+* Mesh pruning.
+* Support for Multivector arithmetic.
+* VolumeIntegrate—and perhaps a more general approach to integration.
+* Stability eigenanalysis
+* Faster optimization algorithms
+
+***
+
+
+
+## Interface
+* Jupyter interface.
+* Plotting library; More sophisticated graphics.
+* 2D plots
+
+***
+## Code cleaning
+* Improve code modularity by defining new objects types through a common interface. This would
+simplify object.c considerably
+
+
+***
+## Morphoview improvment
+* More control over shading. Ability to choose per vertex (interpolated) per element (flat) shading.
+* Compact commands for commonly used primitives. Provision of, e.g., spheres and cylinders, that
+are commonly used in morpho
+* Text. Morphoview should be able to display text.
+* Interactivity. In order to do this, morpho must link with morphoview over ZeroMQ
+* VR integration.
