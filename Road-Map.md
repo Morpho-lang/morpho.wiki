@@ -2,7 +2,7 @@ Here is the Morpho Road Map
 
 V 0.6
 Design Goals
-1. [Error Handling]
+1. [Error Handling](https://github.com/Morpho-lang/morpho/wiki/Error-Handling)
 1. [Language Features]
 1. [Performance]
 1. [Geometry]
