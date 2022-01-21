@@ -38,6 +38,7 @@ where b is a variadic argument. The argument b would work like a list in user co
 
 ***
 ## Performance
+* GPU accelerated algorithms 
 * Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
 * Use pthreads to parallelize force and energy calculations as well as offer sub-virtual machines.
 * Add slots to instances so that lookup can be done swiftly where the property is unambiguous.
