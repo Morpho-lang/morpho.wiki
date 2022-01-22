@@ -1,4 +1,4 @@
-Here is the Morpho Road Map
+This page describes some of the features we're planning for the next release. 
 
 # V 0.6
 # Design Goals
