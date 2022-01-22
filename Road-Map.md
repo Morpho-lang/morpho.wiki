@@ -15,10 +15,10 @@ This page describes some of the features we're planning for the next release.
 
 ## Error Handling
 
-* User-defined error handles.
-* Raising errors from within user code.
-* try...catch to handle errors from within user code
-* Improve re-entrant use of the VM with respect to errors.
+* [ ] User-defined error handles.
+* [ ] Raising errors from within user code.
+* [ ] try...catch to handle errors from within user code
+* [ ] Improve re-entrant use of the VM with respect to errors.
 
 
 ***
