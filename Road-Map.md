@@ -1,6 +1,6 @@
 This page describes some of the features we're planning for the next release. 
 
-# V 0.6
+# version 0.6.0
 # Design Goals
 1. Error Handling
 1. Language Features
