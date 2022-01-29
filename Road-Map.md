@@ -14,10 +14,10 @@ This page describes some of the features we're planning for the next release.
 
 ## Error Handling
 
-* [.] User-defined error handles.
-* [.] Raising errors from within user code.
-* [.] try...catch to handle errors from within user code.
-* [.] Improve re-entrant use of the VM with respect to errors.
+* [X] User-defined error handles.
+* [X] Raising errors from within user code.
+* [X] try...catch to handle errors from within user code.
+* [X] Improve re-entrant use of the VM with respect to errors.
 
 
 ***
@@ -30,7 +30,7 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [ ] Support for Complex Numbers
 * [ ] Fix import ... for to work correctly with multiple imports.
 * [ ] Switch statements
-* [ ] Mutually recursive functions 
+* [X] Mutually recursive functions 
 * [ ] Map/table/sum
 
 
