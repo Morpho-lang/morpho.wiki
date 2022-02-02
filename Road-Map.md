@@ -26,6 +26,7 @@ This page describes some of the features we're planning for the next release.
 * [ ] Variadic arguments in user code such as 
 `fn foo(a,b... , option = 1)`
 where b is a variadic argument. The argument b would work like a list in user code.
+* [X] Improve Array implementation.
 * [ ] List and Array slices using Range objects.
 * [ ] Support for Complex Numbers
 * [ ] Fix import ... for to work correctly with multiple imports.
