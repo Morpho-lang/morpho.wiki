@@ -67,6 +67,8 @@ header file provided as part of the installation.
 * [ ] VolumeIntegrate—and perhaps a more general approach to integration.
 * [ ] Stability eigenanalysis
 * [ ] Faster optimization algorithms
+* [ ] A mesh generator 
+* [ ] Delaunay triangulations
 
 ***
 
