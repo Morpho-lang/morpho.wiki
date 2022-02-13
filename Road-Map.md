@@ -1,4 +1,4 @@
-This page describes some of the features we're planning for the next release. 
+This page describes some of the features we're planning for future releases. 
 
 # version 0.6.0
 # Design Goals
@@ -34,7 +34,12 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [X] Mutually recursive functions 
 * [ ] Map/table/sum
 
+***
+## Debugger
 
+* [ ] Properly support modules
+* [ ] Single stepping 
+* [ ] Ultimately interface with VSCode
 
 ***
 ## Performance
