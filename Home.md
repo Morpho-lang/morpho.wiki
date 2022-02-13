@@ -6,4 +6,4 @@ A release history can be found in [Release History](https://github.com/Morpho-la
 
 Learn about features we're planning to implement in the [Road Map](https://github.com/Morpho-lang/morpho/wiki/Road-Map).
 
-Submit a [Bug](https://github.com/Morpho-lang/morpho/issues/new?assignees=&labels=bug%2C+Needs+Priority&template=bug_report.md&title=%5BBug%5D)
+Submit a [Bug report](https://github.com/Morpho-lang/morpho/issues/new?assignees=&labels=bug%2C+Needs+Priority&template=bug_report.md&title=%5BBug%5D)
