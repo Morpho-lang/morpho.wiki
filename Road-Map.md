@@ -27,7 +27,7 @@ This page describes some of the features we're planning for future releases.
 `fn foo(a,b... , option = 1)`
 where b is a variadic argument. The argument b would work like a list in user code.
 * [X] Improve Array implementation.
-* [ ] List and Array slices using Range objects.
+* [X] List and Array slices using Range objects.
 * [ ] Support for Complex Numbers
 * [ ] Fix import ... for to work correctly with multiple imports.
 * [ ] Switch statements
@@ -37,7 +37,7 @@ where b is a variadic argument. The argument b would work like a list in user co
 ***
 ## Debugger
 
-* [ ] Properly support modules
+* [X] Properly support modules
 * [ ] Single stepping 
 * [ ] Ultimately interface with VSCode
 
@@ -68,7 +68,7 @@ header file provided as part of the installation.
 * [ ] Stability eigenanalysis
 * [ ] Faster optimization algorithms
 * [ ] A mesh generator 
-* [ ] Delaunay triangulations
+* [X] Delaunay triangulations
 
 ***
 
@@ -81,7 +81,6 @@ header file provided as part of the installation.
 ## Code cleaning
 * [ ] Improve code modularity by defining new objects types through a common interface. This would
 simplify object.c considerably
-
 
 ***
 ## Morphoview improvements
