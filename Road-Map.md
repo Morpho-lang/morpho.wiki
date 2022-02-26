@@ -67,7 +67,7 @@ header file provided as part of the installation.
 * [ ] VolumeIntegrate—and perhaps a more general approach to integration.
 * [ ] Stability eigenanalysis
 * [ ] Faster optimization algorithms
-* [ ] A mesh generator 
+* [X] A mesh generator 
 * [X] Delaunay triangulations
 
 ***
@@ -79,7 +79,7 @@ header file provided as part of the installation.
 
 ***
 ## Code cleaning
-* [ ] Improve code modularity by defining new objects types through a common interface. This would
+* [X] Improve code modularity by defining new objects types through a common interface. This would
 simplify object.c considerably
 
 ***
