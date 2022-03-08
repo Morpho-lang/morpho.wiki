@@ -33,12 +33,14 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [ ] Switch statements
 * [X] Mutually recursive functions 
 * [ ] Map/table/sum
+* [ ] Mixins [class ... is ... with]
 
 ***
 ## Debugger
 
 * [X] Properly support modules
 * [ ] Single stepping 
+* [ ] Print expressions
 * [ ] Ultimately interface with VSCode
 
 ***
@@ -56,6 +58,7 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [ ] Dynamically loaded packages compiled in C. Extensions should be writable with a simple morpho.h
 header file provided as part of the installation.
 * [ ] Transpile morpho functions to C and dynamically bind.
+* [ ] A System class. 
 
 ***
 
