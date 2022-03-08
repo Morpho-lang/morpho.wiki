@@ -69,7 +69,7 @@ header file provided as part of the installation.
 * [ ] Support for Multivector arithmetic.
 * [ ] VolumeIntegrate—and perhaps a more general approach to integration.
 * [ ] Stability eigenanalysis
-* [ ] Faster optimization algorithms
+* [ ] Faster and more robust optimization algorithms
 * [X] A mesh generator 
 * [X] Delaunay triangulations
 
