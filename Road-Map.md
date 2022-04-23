@@ -1,7 +1,8 @@
 This page describes some of the features we're planning for future releases. 
 
-# version 0.6.0
-# Design Goals
+# Next major version (0.6.0)
+
+## Areas of focus
 1. Error Handling
 1. Language Features
 1. Performance
@@ -19,7 +20,6 @@ This page describes some of the features we're planning for future releases.
 * [X] try...catch to handle errors from within user code.
 * [X] Improve re-entrant use of the VM with respect to errors.
 
-
 ***
 ## Language Features
 
@@ -28,10 +28,10 @@ This page describes some of the features we're planning for future releases.
 where b is a variadic argument. The argument b would work like a list in user code.
 * [X] Improve Array implementation.
 * [X] List and Array slices using Range objects.
-* [ ] Support for Complex Numbers
-* [ ] Fix import ... for to work correctly with multiple imports.
-* [ ] Switch statements
 * [X] Mutually recursive functions 
+* [X] Support for Complex Numbers
+* [ ] Improve import 
+* [ ] Switch statements
 * [ ] Map/table/sum
 * [ ] Mixins [class ... is ... with]
 
@@ -40,45 +40,38 @@ where b is a variadic argument. The argument b would work like a list in user co
 
 * [X] Properly support modules
 * [ ] Single stepping 
+* [ ] Set and remove breakpoints
 * [ ] Print expressions
+* [ ] Set expressions
 * [ ] Ultimately interface with VSCode
 
 ***
 ## Performance
 * [ ] GPU accelerated algorithms 
-* [ ] Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
-* [ ] Use pthreads to parallelize force and energy calculations as well as offer sub-virtual machines.
-* [ ] Add slots to instances so that lookup can be done swiftly where the property is unambiguous.
+* [ ] Parallelization of force and energy calculations. 
 * [ ] Low-level tuning of the VM
-  * Is it advantageous to eliminate the register/constant flags and hence gain more opcodes?
-  * Are BLT, BEQ, BLE instructions beneficial?
+  * [ ] Test performance of redesigned instruction set eliminating constant flags. 
+  * [ ] Alternative call procedure to reduce register wipes. 
 * [ ] Optimizer
-  * Repeated expressions
-  * Conversion of method calls to function calls where the class is unambiguous
-* [ ] Dynamically loaded packages compiled in C. Extensions should be writable with a simple morpho.h
-header file provided as part of the installation.
-* [ ] Transpile morpho functions to C and dynamically bind.
+  * [ ] Various code transformations
+  * [ ] Conversion of method calls to function calls where the class is unambiguous
+  * [ ] Moving properties to slots to avoid 
+  * [ ] Additional opcodes, e.g. test-and-branch instructions to improve performance 
 * [ ] A System class. 
+  * [ ] Dynamically link packages compiled in C. Extensions should be writable with a simple morpho.h
+header file provided as part of the installation.
 
 ***
 
 ## Geometry
-* [ ] Mesh data structures needs to be rethought to provide orientation.
+* [ ] Provide orientation information for meshes
 * [ ] Support for multiple types of element and discretization.
 * [ ] Mesh pruning.
-* [ ] Support for Multivector arithmetic.
-* [ ] VolumeIntegrate—and perhaps a more general approach to integration.
+* [ ] A more modular integrator and support for volume integration
 * [ ] Stability eigenanalysis
 * [ ] Faster and more robust optimization algorithms
 * [X] A mesh generator 
 * [X] Delaunay triangulations
-
-***
-
-## Interface
-* [ ] Jupyter interface.
-* [ ] Plotting library; More sophisticated graphics.
-* [ ] 2D plots
 
 ***
 ## Code cleaning
@@ -90,6 +83,16 @@ simplify object.c considerably
 * [ ] More control over shading. Ability to choose per vertex (interpolated) per element (flat) shading.
 * [ ] Compact commands for commonly used primitives. Provision of, e.g., spheres and cylinders, that
 are commonly used in morpho
-* [ ] Text. Morphoview should be able to display text.
+* [ ] Text support.
 * [ ] Interactivity. In order to do this, morpho must link with morphoview over ZeroMQ
 * [ ] VR integration.
+
+# Future versions
+
+* [ ] Sub-virtual machines, promises etc. 
+* [ ] Transpile morpho functions to C and dynamically bind.
+* [ ] Support for Multivector arithmetic.
+* [ ] Jupyter interface.
+* [ ] Plotting library; More sophisticated graphics.
+* [ ] 2D plots
+* [ ] Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
