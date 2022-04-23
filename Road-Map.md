@@ -77,9 +77,6 @@ simplify object.c considerably
 * [ ] Compact commands for commonly used primitives. Provision of, e.g., spheres and cylinders, that
 are commonly used in morpho
 * [ ] Text support.
-* [ ] Interactivity. In order to do this, morpho must link with morphoview over ZeroMQ
-* [ ] VR integration.
-
 
 ***
 
@@ -92,3 +89,5 @@ are commonly used in morpho
 * [ ] Plotting library; More sophisticated graphics.
 * [ ] 2D plots
 * [ ] Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
+* [ ] VR integration in morphoview
+* [ ] Morphoview interactivity. In order to do this, morpho must link with morphoview over ZeroMQ
