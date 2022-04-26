@@ -47,7 +47,7 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [ ] GPU accelerated algorithms 
 * [ ] Parallelization of force and energy calculations. 
 * [ ] Low-level tuning of the VM
-  * [ ] Test performance of redesigned instruction set eliminating constant flags. 
+  * [X] Test performance of redesigned instruction set eliminating constant flags. 
   * [ ] Alternative call procedure to reduce register wipes. 
 * [ ] Optimizer
   * [ ] Various code transformations
