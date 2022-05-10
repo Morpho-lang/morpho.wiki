@@ -22,7 +22,7 @@ This page describes some of the features we're planning for future releases.
 
 ## Language Features
 
-* [ ] Variadic arguments in user code such as 
+* [X] Variadic arguments in user code such as 
 `fn foo(a,b... , option = 1)`
 where b is a variadic argument. The argument b would work like a list in user code.
 * [X] Improve Array implementation.
@@ -46,9 +46,9 @@ where b is a variadic argument. The argument b would work like a list in user co
 ## Performance
 * [ ] GPU accelerated algorithms 
 * [ ] Parallelization of force and energy calculations. 
-* [ ] Low-level tuning of the VM
+* [X] Low-level tuning of the VM
   * [X] Test performance of redesigned instruction set eliminating constant flags. 
-  * [ ] Alternative call procedure to reduce register wipes. 
+  * [X] Alternative call procedure to reduce register wipes. 
 * [ ] Optimizer
   * [ ] Various code transformations
   * [ ] Conversion of method calls to function calls where the class is unambiguous
