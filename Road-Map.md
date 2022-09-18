@@ -52,17 +52,17 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [ ] Optimizer
   * [ ] Various code transformations
   * [ ] Conversion of method calls to function calls where the class is unambiguous
-  * [ ] Moving properties to slots to avoid 
+  * [ ] Moving properties to slots to avoid dictionary lookup
   * [ ] Additional opcodes, e.g. test-and-branch instructions to improve performance 
-* [ ] A System class. 
+* [X] A System class. 
   * [ ] Dynamically link packages compiled in C. Extensions should be writable with a simple morpho.h
 header file provided as part of the installation.
 
 ## Geometry
 * [ ] Provide orientation information for meshes
 * [ ] Support for multiple types of element and discretization.
-* [ ] Mesh pruning.
-* [ ] A more modular integrator and support for volume integration
+* [X] Mesh pruning.
+* [X] Support for volume integration
 * [ ] Stability eigenanalysis
 * [ ] Faster and more robust optimization algorithms
 * [X] A mesh generator 
@@ -73,16 +73,16 @@ header file provided as part of the installation.
 simplify object.c considerably
 
 ## Morphoview improvements
-* [ ] More control over shading. Ability to choose per vertex (interpolated) per element (flat) shading.
-* [ ] Compact commands for commonly used primitives. Provision of, e.g., spheres and cylinders, that
-are commonly used in morpho
-* [ ] Text support.
+* [ ] More control over shading. Ability to choose per vertex (interpolated) or per element (flat) shading.
+* [X] Text support.
+* [X] Improved graphics module to support text 
 
 ***
 
 # Future versions
 
 * [ ] Sub-virtual machines, promises etc. 
+* [ ] A more modular integrator. 
 * [ ] Transpile morpho functions to C and dynamically bind.
 * [ ] Support for Multivector arithmetic.
 * [ ] Jupyter interface.
