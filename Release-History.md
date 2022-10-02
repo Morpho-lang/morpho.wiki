@@ -1,5 +1,5 @@
 ## v0.5.3, May 4 2022
-* Support for complex numbers. 
+* Support for complex numbers via a `Complex` class. 
 * Meshslice module enables taking a slice through a `Mesh` and associated `Field` objects. 
 * Improved `File` class. 
 * Many bugfixes.
