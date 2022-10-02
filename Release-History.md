@@ -1,3 +1,10 @@
+## v0.5.3, May 4 2022
+* Support for complex numbers. 
+* Meshslice module enables taking a slice through a `Mesh` and associated `Field` objects. 
+* Improved `File` class. 
+* Many bugfixes.
+* Apple M1 support.
+
 ## v0.5.2, Mar 1 2022
 * New `meshgen` module to create meshes in 2D and 3D.
 * New `delaunay` module to create Delaunay triangulations in arbitrary dimensions.
