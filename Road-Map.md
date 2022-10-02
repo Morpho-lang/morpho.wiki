@@ -5,6 +5,7 @@ This page describes some of the features we're planning for future releases.
 ## Areas of focus
 1. Error Handling
 1. Language Features
+1. Debugger
 1. Performance
 1. Geometry
 1. Interface
@@ -39,12 +40,11 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [X] Properly support modules
 * [ ] Single stepping 
 * [ ] Set and remove breakpoints
-* [ ] Print expressions
+* [X] Print expressions
 * [ ] Set expressions
-* [ ] Ultimately interface with VSCode
 
 ## Performance
-* [ ] GPU accelerated algorithms 
+
 * [ ] Parallelization of force and energy calculations. 
 * [X] Low-level tuning of the VM
   * [X] Test performance of redesigned instruction set eliminating constant flags. 
@@ -55,10 +55,9 @@ where b is a variadic argument. The argument b would work like a list in user co
   * [ ] Moving properties to slots to avoid dictionary lookup
   * [ ] Additional opcodes, e.g. test-and-branch instructions to improve performance 
 * [X] A System class. 
-  * [ ] Dynamically link packages compiled in C. Extensions should be writable with a simple morpho.h
-header file provided as part of the installation.
 
 ## Geometry
+
 * [ ] Provide orientation information for meshes
 * [ ] Support for multiple types of element and discretization.
 * [X] Mesh pruning.
@@ -69,10 +68,12 @@ header file provided as part of the installation.
 * [X] Delaunay triangulations
 
 ## Code cleaning
+
 * [X] Improve code modularity by defining new objects types through a common interface. This would
 simplify object.c considerably
 
 ## Morphoview improvements
+
 * [ ] More control over shading. Ability to choose per vertex (interpolated) or per element (flat) shading.
 * [X] Text support.
 * [X] Improved graphics module to support text 
@@ -81,13 +82,21 @@ simplify object.c considerably
 
 # Future versions
 
+* [ ] GPU accelerated algorithms.
 * [ ] Sub-virtual machines, promises etc. 
-* [ ] A more modular integrator. 
-* [ ] Transpile morpho functions to C and dynamically bind.
 * [ ] Support for Multivector arithmetic.
+* [ ] Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
 * [ ] Jupyter interface.
+* [ ] Interface debugger with VSCode.
+* [ ] A more modular integrator. 
+* [ ] Dynamically linked extensions compiled in C, loaded with import and compiled with headers. 
+  * [ ] libcurl 
+  * [ ] zeromq 
+  * [ ] Transpile morpho functions to C and dynamically bind.
+* [ ] Package versioning 
+* [ ] Simple package manager 
 * [ ] Plotting library; More sophisticated graphics.
 * [ ] 2D plots
-* [ ] Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
 * [ ] VR integration in morphoview
 * [ ] Morphoview interactivity. In order to do this, morpho must link with morphoview over ZeroMQ
+
