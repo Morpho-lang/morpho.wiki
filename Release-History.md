@@ -1,3 +1,11 @@
+## v0.5.4, Oct 3 2022
+(See releasenotes/version-0.5.4 for details) 
+* Morphoview now supports text rendering. The `graphics`, `plot` and `povray` modules have been updated to support this, including new `ScaleBar` and `plotmeshlabels`. 
+* Meshtools extensively revised, including new `MeshPruner` class to coarsen meshes. 3D refinement now supported. Improved refinement of Selections. 
+* Variadic functions can accept variable numbers of parameters. 
+* New `System` class will become a repository for new system-related functionality. 
+* Many bugfixes. 
+
 ## v0.5.3, May 4 2022
 * Support for complex numbers via a `Complex` class. 
 * Meshslice module enables taking a slice through a `Mesh` and associated `Field` objects. 
