@@ -45,6 +45,7 @@ where b is a variadic argument. The argument b would work like a list in user co
 
 ## Performance
 
+* [X] Profiler.
 * [ ] Parallelization of force and energy calculations. 
 * [X] Low-level tuning of the VM
   * [X] Test performance of redesigned instruction set eliminating constant flags. 
