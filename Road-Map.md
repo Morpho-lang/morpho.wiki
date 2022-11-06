@@ -33,7 +33,7 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [ ] Improve import 
 * [ ] Switch statements
 * [ ] Map/table/sum
-* [ ] Mixins [class ... is ... with]
+* [X] Mixins [class ... is ... with]
 
 ## Debugger
 
@@ -50,8 +50,8 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [X] Low-level tuning of the VM
   * [X] Test performance of redesigned instruction set eliminating constant flags. 
   * [X] Alternative call procedure to reduce register wipes. 
-* [ ] Optimizer
-  * [ ] Various code transformations
+* [X] Optimizer
+  * [X] Various code transformations
   * [ ] Conversion of method calls to function calls where the class is unambiguous
   * [ ] Moving properties to slots to avoid dictionary lookup
   * [ ] Additional opcodes, e.g. test-and-branch instructions to improve performance 
