@@ -38,8 +38,8 @@ where b is a variadic argument. The argument b would work like a list in user co
 ## Debugger
 
 * [X] Properly support modules
-* [ ] Single stepping 
-* [ ] Set and remove breakpoints
+* [X] Single stepping 
+* [X] Set and remove breakpoints
 * [X] Print expressions
 * [ ] Set expressions
 
