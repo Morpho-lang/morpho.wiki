@@ -31,8 +31,6 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [X] Mutually recursive functions 
 * [X] Support for Complex Numbers
 * [ ] Improve import 
-* [ ] Switch statements
-* [ ] Map/table/sum
 * [X] Mixins [class ... is ... with]
 
 ## Debugger
@@ -86,6 +84,8 @@ simplify object.c considerably
 * [ ] GPU accelerated algorithms.
 * [ ] Sub-virtual machines, promises etc. 
 * [ ] Multiple dispatch.
+* [ ] Switch statements (maybe?)
+* [ ] Map/table/sum (maybe?)
 * [ ] Support for Multivector arithmetic.
 * [ ] Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
 * [ ] Jupyter interface.
