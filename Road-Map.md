@@ -85,6 +85,7 @@ simplify object.c considerably
 
 * [ ] GPU accelerated algorithms.
 * [ ] Sub-virtual machines, promises etc. 
+* [ ] Multiple dispatch.
 * [ ] Support for Multivector arithmetic.
 * [ ] Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
 * [ ] Jupyter interface.
