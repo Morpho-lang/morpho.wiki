@@ -30,7 +30,7 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [X] List and Array slices using Range objects.
 * [X] Mutually recursive functions 
 * [X] Support for Complex Numbers
-* [ ] Improve import 
+* [X] Improve import 
 * [X] Mixins [class ... is ... with]
 
 ## Debugger
