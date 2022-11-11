@@ -39,7 +39,7 @@ where b is a variadic argument. The argument b would work like a list in user co
 * [X] Single stepping 
 * [X] Set and remove breakpoints
 * [X] Print expressions
-* [ ] Set expressions
+* [X] Set expressions
 
 ## Performance
 
