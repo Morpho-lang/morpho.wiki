@@ -73,7 +73,6 @@ simplify object.c considerably
 
 ## Morphoview improvements
 
-* [ ] More control over shading. Ability to choose per vertex (interpolated) or per element (flat) shading.
 * [X] Text support.
 * [X] Improved graphics module to support text 
 
@@ -101,4 +100,4 @@ simplify object.c considerably
 * [ ] 2D plots
 * [ ] VR integration in morphoview
 * [ ] Morphoview interactivity. In order to do this, morpho must link with morphoview over ZeroMQ
-
+* [ ] More control over shading. Ability to choose per vertex (interpolated) or per element (flat) shading.
