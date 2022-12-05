@@ -1,3 +1,11 @@
+# v0.5.5, Dec 5 2022
+(See releasenotes/version-0.5.5 for details) 
+* Significantly improved performance, particularly on mesh generation. 
+* Improved manual and new developer's guide. 
+* New developer tools, including a debugger and profiler. 
+* Improvements to linear algebra functionality.
+* Mixins.
+
 ## v0.5.4, Oct 3 2022
 (See releasenotes/version-0.5.4 for details) 
 * Morphoview now supports text rendering. The `graphics`, `plot` and `povray` modules have been updated to support this, including new `ScaleBar` and `plotmeshlabels`. 
