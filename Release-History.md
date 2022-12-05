@@ -1,4 +1,4 @@
-# v0.5.5, Dec 5 2022
+## v0.5.5, Dec 5 2022
 (See releasenotes/version-0.5.5 for details) 
 * Significantly improved performance, particularly on mesh generation. 
 * Improved manual and new developer's guide. 
