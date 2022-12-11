@@ -86,6 +86,7 @@ simplify object.c considerably
 * [ ] Multiple return values.
 * [ ] Switch statements (maybe?)
 * [ ] Map/table/sum (maybe?)
+* [ ] Improvements to Linear Algebra [complex matrices, additional Sparse formats etc.]
 * [ ] Support for Multivector arithmetic.
 * [ ] Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
 * [ ] Jupyter interface.
