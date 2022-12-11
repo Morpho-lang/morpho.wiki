@@ -83,6 +83,7 @@ simplify object.c considerably
 * [ ] GPU accelerated algorithms.
 * [ ] Sub-virtual machines, promises etc. 
 * [ ] Multiple dispatch.
+* [ ] Multiple return values.
 * [ ] Switch statements (maybe?)
 * [ ] Map/table/sum (maybe?)
 * [ ] Support for Multivector arithmetic.
