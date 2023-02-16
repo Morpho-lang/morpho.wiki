@@ -44,25 +44,18 @@ where b is a variadic argument. The argument b would work like a list in user co
 ## Performance
 
 * [X] Profiler.
-* [ ] Parallelization of force and energy calculations. 
+* [X] Parallelization of force and energy calculations. 
 * [X] Low-level tuning of the VM
   * [X] Test performance of redesigned instruction set eliminating constant flags. 
   * [X] Alternative call procedure to reduce register wipes. 
 * [X] Optimizer
   * [X] Various code transformations
-  * [ ] Conversion of method calls to function calls where the class is unambiguous
-  * [ ] Moving properties to slots to avoid dictionary lookup
-  * [ ] Additional opcodes, e.g. test-and-branch instructions to improve performance 
 * [X] A System class. 
 
 ## Geometry
 
-* [ ] Provide orientation information for meshes
-* [ ] Support for multiple types of element and discretization.
 * [X] Mesh pruning.
 * [X] Support for volume integration
-* [ ] Stability eigenanalysis
-* [ ] Faster and more robust optimization algorithms
 * [X] A mesh generator 
 * [X] Delaunay triangulations
 
@@ -80,6 +73,9 @@ simplify object.c considerably
 
 # Future versions
 
+* [ ] Support for multiple types of element and discretization.
+* [ ] Provide orientation information for meshes
+* [ ] Stability eigenanalysis
 * [ ] GPU accelerated algorithms.
 * [ ] Sub-virtual machines, promises etc. 
 * [ ] Multiple dispatch.
@@ -92,7 +88,7 @@ simplify object.c considerably
 * [ ] Jupyter interface.
 * [ ] Interface debugger with VSCode.
 * [ ] A more modular integrator. 
-* [ ] Dynamically linked extensions compiled in C, loaded with import and compiled with headers. 
+* [X] Dynamically linked extensions compiled in C, loaded with import and compiled with headers. 
   * [ ] libcurl 
   * [ ] zeromq 
   * [ ] Transpile morpho functions to C and dynamically bind.
@@ -103,3 +99,7 @@ simplify object.c considerably
 * [ ] VR integration in morphoview
 * [ ] Morphoview interactivity. In order to do this, morpho must link with morphoview over ZeroMQ
 * [ ] More control over shading. Ability to choose per vertex (interpolated) or per element (flat) shading.
+* [ ] Improved optimizer 
+  * [ ] Conversion of method calls to function calls where the class is unambiguous
+  * [ ] Moving properties to slots to avoid dictionary lookup
+  * [ ] Additional opcodes, e.g. test-and-branch instructions to improve performance 
