@@ -1,105 +1,80 @@
-This page describes some of the features we're planning for future releases. 
+# Roadmap
 
-# Next major version (0.6.0)
+Morpho 0.6.x will continue to extend the range of problems morpho can solve, provide improved performance, and convert the code to a more modular structure. We aim to release a new version quarterly. To create 0.6 have separated morpho into a shared library, hosted in this repository, and a separate [terminal app](https://github.com/Morpho-lang/morpho-cli), which allows morpho to be used in more ways. We expect to simplify the library by moving core functionality out into extensions. 
 
-## Areas of focus
-1. Error Handling
-1. Language Features
-1. Debugger
-1. Performance
-1. Geometry
-1. Interface
-1. Code cleaning
-1. Morphoview improvements
+Below are some of our goals for the 0.6.x series: 
 
-***
-
-## Error Handling
-
-* [X] User-defined error handles.
-* [X] Raising errors from within user code.
-* [X] try...catch to handle errors from within user code.
-* [X] Improve re-entrant use of the VM with respect to errors.
+Contributions are welcome! Please suggest desirable new features via the Issue tracker above, and refer to [the contributor guide](https://github.com/morpho-lang/morpho).
 
 ## Language Features
 
-* [X] Variadic arguments in user code such as 
-`fn foo(a,b... , option = 1)`
-where b is a variadic argument. The argument b would work like a list in user code.
-* [X] Improve Array implementation.
-* [X] List and Array slices using Range objects.
-* [X] Mutually recursive functions 
-* [X] Support for Complex Numbers
-* [X] Improve import 
-* [X] Mixins [class ... is ... with]
+* [ ] Type checking and type inference in the compiler.
+* [ ] Multiple dispatch. (0.6.1)
+* [ ] Formatting as part of string interpolation syntax.
+* [ ] Add named properties to classes.
+* [ ] Obviate need for `self` as part of method calls. 
+* [ ] Switch statements.
+* [ ] Ternary operator.
 
-## Debugger
+## Additional Features
 
-* [X] Properly support modules
-* [X] Single stepping 
-* [X] Set and remove breakpoints
-* [X] Print expressions
-* [X] Set expressions
+* [ ] Complex matrices and other storage schemes.
+* [ ] Extend Fields to enable complex matrices.
+* [ ] Half-Edge mesh structure.
+* [ ] Support for multiple types of element and discretization. (0.6.1)
+* [ ] Support for parallelization.
+
+## User Experience
+
+* [ ] Additional installation options, e.g. `apt`, `conda`.
+* [ ] Package versioning.
+* [ ] Package manager.
+* [ ] Improved interface for stability eigenanalysis.
+* [ ] Jupyter interface.
+* [ ] Interface debugger with VSCode.
+
+## Developer Experience
+
+* [ ] Improve debugger to allow calling functions and evaluating expressions.
+* [ ] Clean and improve the morpho API to enhance embeddability and writing extensions.
+* [ ] Allow optional arguments in morpho_call.
+* [ ] Allow extensions to load other extensions.
+* [ ] Allow extensions to check compatibility.
+
+## Modularization
+
+* [ ] Move functionals, and potentially the computational geometry library, into an extension.
+* [ ] Move non-core bundled modules (e.g. the VTK module) into extensions.
+
+## Minor Features
+
+* [ ] Enable use of keywords as property and method labels.
+* [ ] Star, closure and link methods for Selection.
 
 ## Performance
 
-* [X] Profiler.
-* [X] Parallelization of force and energy calculations. 
-* [X] Low-level tuning of the VM
-  * [X] Test performance of redesigned instruction set eliminating constant flags. 
-  * [X] Alternative call procedure to reduce register wipes. 
-* [X] Optimizer
-  * [X] Various code transformations
-* [X] A System class. 
+* [ ] New optimization module implementing quasinewton, etc. (0.6.1)
+* [ ] Rewrite bytecode optimizer to correctly perform data flow analysis.
+* [ ] Add slots to classes and instances (ties into names properties on classes)
+* [ ] Permit parallelization in morpho, e.g. through map. 
 
-## Geometry
+## Bug fixes
 
-* [X] Mesh pruning.
-* [X] Support for volume integration
-* [X] A mesh generator 
-* [X] Delaunay triangulations
+* [ ] Fix Range class.
+* [ ] Redesign CALL opcode to enable automated checking of positional arguments. 
 
-## Code cleaning
+## Extensions
 
-* [X] Improve code modularity by defining new objects types through a common interface. This would
-simplify object.c considerably
-
-## Morphoview improvements
-
-* [X] Text support.
-* [X] Improved graphics module to support text 
-
-***
-
-# Future versions
-
-* [ ] Support for multiple types of element and discretization.
-* [ ] Provide orientation information for meshes
-* [ ] Stability eigenanalysis
-* [ ] GPU accelerated algorithms.
-* [ ] Sub-virtual machines, promises etc. 
-* [ ] Multiple dispatch.
-* [ ] Multiple return values.
-* [ ] Switch statements (maybe?)
-* [ ] Map/table/sum (maybe?)
-* [ ] Improvements to Linear Algebra [complex matrices, additional Sparse formats etc.]
-* [ ] Support for Multivector arithmetic.
-* [ ] Permit compilation with alternative libraries such as Librsb Intel math kernel libraries and PetSc.
-* [ ] Jupyter interface.
-* [ ] Interface debugger with VSCode.
-* [ ] A more modular integrator. 
-* [X] Dynamically linked extensions compiled in C, loaded with import and compiled with headers. 
-  * [ ] libcurl 
-  * [ ] zeromq 
-  * [ ] Transpile morpho functions to C and dynamically bind.
-* [ ] Package versioning 
-* [ ] Simple package manager 
 * [ ] Plotting library; More sophisticated graphics.
-* [ ] 2D plots
-* [ ] VR integration in morphoview
-* [ ] Morphoview interactivity. In order to do this, morpho must link with morphoview over ZeroMQ
-* [ ] More control over shading. Ability to choose per vertex (interpolated) or per element (flat) shading.
-* [ ] Improved optimizer 
-  * [ ] Conversion of method calls to function calls where the class is unambiguous
-  * [ ] Moving properties to slots to avoid dictionary lookup
-  * [ ] Additional opcodes, e.g. test-and-branch instructions to improve performance 
+* [ ] libcurl 
+* [ ] zeromq 
+* [ ] images
+* [ ] multivectors
+* [ ] GPU acceleration.
+
+## Morphoview 
+
+* [ ] More flexible shading model.
+* [ ] Improve API to facilitate less bandwidth.
+* [ ] Interactivity using ZeroMQ.
+* [ ] AR integration in morphoview or via separate app.
