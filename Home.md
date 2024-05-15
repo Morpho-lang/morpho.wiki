@@ -1,8 +1,8 @@
 The Morpho wiki contains release information about the project and our future plans. 
 
-Read the [Manual](https://github.com/Morpho-lang/morpho/blob/main/manual/manual.pdf).
+Read the [Manual](https://github.com/morpho-lang/morpho-manual).
 
-A release history can be found in [Release History](https://github.com/Morpho-lang/morpho/wiki/Release-History).
+Release notes for each version can be found in the [Release History](https://github.com/Morpho-lang/morpho/tree/main/releasenotes).
 
 Learn about features we're planning to implement in the [Road Map](https://github.com/Morpho-lang/morpho/wiki/Road-Map).
 
