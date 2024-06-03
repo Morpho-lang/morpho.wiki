@@ -9,7 +9,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 ## Language Features
 
 * [ ] Type checking and type inference in the compiler.
-* [ ] Multiple dispatch. (0.6.1)
+* [X] Multiple dispatch. (0.6.1)
 * [ ] Formatting as part of string interpolation syntax.
 * [ ] Add named properties to classes.
 * [ ] Obviate need for `self` as part of method calls. 
