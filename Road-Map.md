@@ -14,7 +14,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [ ] Add named properties to classes.
 * [ ] Obviate need for `self` as part of method calls. 
 * [ ] Switch statements.
-* [ ] Ternary operator.
+* [X] Ternary operator.
 
 ## Additional Features
 
