@@ -48,13 +48,13 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 
 ## Minor Features
 
-* [ ] Enable use of keywords as property and method labels.
+* [X] Enable use of keywords as property and method labels. (0.6.2)
 * [ ] Star, closure and link methods for Selection.
 
 ## Performance
 
 * [X] New optimization module implementing quasinewton, etc. [see separate GitHub repository](https://github.com/morpho-lang/morpho-optimize4)
-* [ ] Rewrite bytecode optimizer to correctly perform data flow analysis.
+* [ ] Resurrect bytecode optimizer as an extension and incorporate data flow analysis.
 * [ ] Add slots to classes and instances (ties into names properties on classes)
 * [ ] Permit parallelization in morpho, e.g. through map. 
 
