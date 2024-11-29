@@ -1,6 +1,6 @@
 # Roadmap
 
-Morpho 0.6.x will continue to extend the range of problems morpho can solve, provide improved performance, and convert the code to a more modular structure. We aim to release a new version quarterly. To create 0.6 have separated morpho into a shared library, hosted in this repository, and a separate [terminal app](https://github.com/Morpho-lang/morpho-cli), which allows morpho to be used in more ways. We expect to simplify the library by moving core functionality out into extensions. 
+Morpho 0.6.x will continue to extend the range of problems morpho can solve, provide improved performance, and convert the code to a more modular structure. We aim to release a new version quarterly. To create 0.6 we have separated morpho into a shared library, hosted in this repository, and a separate [terminal app](https://github.com/Morpho-lang/morpho-cli), which allows morpho to be used in more ways. We expect to simplify the library by moving core functionality out into extensions. 
 
 Below are some of our goals for the 0.6.x series: 
 
