@@ -6,6 +6,6 @@ Release notes for old versions can be found in the [release notes folder](https:
 
 Submit a [Bug Report](https://github.com/Morpho-lang/morpho/issues/new?assignees=&labels=bug%2C+Needs+Priority&template=bug_report.md&title=%5BBug%5D).
 
-Documentation is available via the [Manual](https://github.com/morpho-lang/morpho-manual) and [Developer's guide](https://github.com/Morpho-lang/morpho-devguide).
+Documentation for morpho is available via the [Manual](https://github.com/morpho-lang/morpho-manual) and [Developer's guide](https://github.com/Morpho-lang/morpho-devguide).
 
 
