@@ -14,14 +14,14 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [ ] Add named properties to classes.
 * [ ] Obviate need for `self` as part of method calls. 
 * [ ] Switch statements.
-* [X] Ternary operator.
+* [X] Ternary operator. (0.6.2)
 
 ## Additional Features
 
 * [ ] Complex matrices and other storage schemes.
 * [ ] Extend Fields to enable complex matrices.
 * [ ] Half-Edge mesh structure.
-* [ ] Support for multiple types of element and discretization. (0.6.1)
+* [ ] Support for multiple types of element and discretization.
 * [ ] Support for parallelization.
 
 ## User Experience
@@ -30,7 +30,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [ ] Package versioning.
 * [ ] Package manager.
 * [ ] Improved interface for stability eigenanalysis.
-* [ ] Jupyter interface.
+* [X] Jupyter interface. See the [xeus-morpho](https://github.com/morpho-lang/xeus-morpho) project. 
 * [ ] Interface debugger with VSCode.
 
 ## Developer Experience
@@ -53,7 +53,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 
 ## Performance
 
-* [ ] New optimization module implementing quasinewton, etc. (0.6.1)
+* [X] New optimization module implementing quasinewton, etc. [see separate GitHub repository](https://github.com/morpho-lang/morpho-optimize4)
 * [ ] Rewrite bytecode optimizer to correctly perform data flow analysis.
 * [ ] Add slots to classes and instances (ties into names properties on classes)
 * [ ] Permit parallelization in morpho, e.g. through map. 
