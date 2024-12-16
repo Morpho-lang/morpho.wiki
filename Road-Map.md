@@ -67,7 +67,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 
 * [ ] Plotting library; More sophisticated graphics.
 * [ ] libcurl 
-* [ ] zeromq 
+* [ ] zeromq. Package available on a [separate Github repository](https://github.com/morpho-lang/morpho-zeromq)
 * [ ] images
 * [ ] multivectors
 * [ ] GPU acceleration.
