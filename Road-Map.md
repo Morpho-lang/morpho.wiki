@@ -54,7 +54,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 ## Performance
 
 * [X] New optimization module implementing quasinewton, etc. [see separate GitHub repository](https://github.com/morpho-lang/morpho-optimize4)
-* [ ] Resurrect bytecode optimizer as an extension and incorporate data flow analysis.
+* [ ] Resurrect bytecode optimizer as an extension and incorporate data flow analysis. [see separate Github repository](https://github.com/morpho-lang/morpho-bytecodeoptimizer)
 * [ ] Add slots to classes and instances (ties into names properties on classes)
 * [ ] Permit parallelization in morpho, e.g. through map. 
 
