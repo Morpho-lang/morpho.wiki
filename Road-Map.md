@@ -28,7 +28,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 
 * [ ] Additional installation options, e.g. `apt`, `conda`.
 * [ ] Package versioning.
-* [ ] Package manager.
+* [X] Package manager. See the [morphopm repository](https://github.com/morpho-lang/morpho-morphopm)
 * [ ] Improved interface for stability eigenanalysis.
 * [X] Jupyter interface. See the [xeus-morpho](https://github.com/morpho-lang/xeus-morpho) project. 
 * [ ] Interface debugger with VSCode.
@@ -66,8 +66,8 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 ## Extensions
 
 * [ ] Plotting library; More sophisticated graphics.
-* [ ] libcurl 
-* [ ] zeromq. Package available on a [separate Github repository](https://github.com/morpho-lang/morpho-zeromq)
+* [X] libcurl Package available on a [separate Github repository](https://github.com/morpho-lang/morpho-curl)
+* [X] zeromq. Package available on a [separate Github repository](https://github.com/morpho-lang/morpho-zeromq)
 * [ ] images
 * [ ] multivectors
 * [ ] GPU acceleration.
