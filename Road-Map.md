@@ -60,8 +60,8 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 
 ## Bug fixes
 
-* [ ] Fix Range class.
-* [ ] Redesign CALL opcode to enable automated checking of positional arguments. 
+* [X] Fix Range class. (0.6.2)
+* [X] Redesign CALL opcode to enable automated checking of positional arguments. (0.6.2)
 
 ## Extensions
 
