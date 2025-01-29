@@ -27,6 +27,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 ## User Experience
 
 * [ ] Additional installation options, e.g. `apt`, `conda`.
+* [ ] A native Windows version. [In progress: see PR #298]
 * [ ] Package versioning.
 * [X] Package manager. See the [morphopm repository](https://github.com/morpho-lang/morpho-morphopm)
 * [ ] Improved interface for stability eigenanalysis.
