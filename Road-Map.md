@@ -21,7 +21,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [ ] Complex matrices and other storage schemes.
 * [ ] Extend Fields to enable complex matrices.
 * [ ] Half-Edge mesh structure.
-* [ ] Support for multiple types of element and discretization.
+* [X] Support for multiple types of element and discretization. (0.6.3)
 * [ ] Support for parallelization.
 
 ## User Experience
