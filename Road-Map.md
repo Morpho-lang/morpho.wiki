@@ -15,6 +15,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [ ] Obviate need for `self` as part of method calls. 
 * [ ] Switch statements.
 * [X] Ternary operator. (0.6.2)
+* [ ] Improve iterators.
 
 ## Additional Features
 
@@ -41,6 +42,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [ ] Allow optional arguments in morpho_call.
 * [ ] Allow extensions to load other extensions.
 * [ ] Allow extensions to check compatibility.
+* [ ] Improve standard classes. 
 
 ## Modularization
 
