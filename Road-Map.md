@@ -12,7 +12,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [X] Multiple dispatch. (0.6.1)
 * [ ] Formatting as part of string interpolation syntax.
 * [ ] Add named properties to classes.
-* [ ] Obviate need for `self` as part of method calls. 
+* [X] Obviate need for `self` as part of method calls. (0.6.3)
 * [ ] Switch statements.
 * [X] Ternary operator. (0.6.2)
 * [ ] Improve iterators.
