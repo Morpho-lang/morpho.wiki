@@ -24,6 +24,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [ ] Half-Edge mesh structure.
 * [X] Support for multiple types of element and discretization. (0.6.3)
 * [ ] CG3 discretization.
+* [ ] integrand() should return a Field.
 * [ ] Hessians.
 * [ ] Support for parallelization.
 
