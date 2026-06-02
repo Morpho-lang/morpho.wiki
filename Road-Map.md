@@ -23,9 +23,9 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [ ] Extend Fields to enable complex matrices.
 * [ ] Half-Edge mesh structure.
 * [X] Support for multiple types of element and discretization. (0.6.3)
-* [ ] CG3 discretization. (0.6.4)
+* [X] CG3 discretization. (0.6.4)
 * [ ] integrand() should return a Field.
-* [ ] Hessians. (0.6.4)
+* [X] Hessians. (0.6.4)
 * [ ] Support for parallelization.
 
 ## User Experience
