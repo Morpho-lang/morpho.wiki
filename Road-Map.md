@@ -19,19 +19,19 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 
 ## Additional Features
 
-* [ ] Complex matrices and other storage schemes.
+* [X] Complex matrices and other storage schemes. (0.6.4)
 * [ ] Extend Fields to enable complex matrices.
 * [ ] Half-Edge mesh structure.
 * [X] Support for multiple types of element and discretization. (0.6.3)
-* [ ] CG3 discretization.
+* [ ] CG3 discretization. (0.6.4)
 * [ ] integrand() should return a Field.
-* [ ] Hessians.
+* [ ] Hessians. (0.6.4)
 * [ ] Support for parallelization.
 
 ## User Experience
 
 * [ ] Additional installation options, e.g. `apt`, `conda`.
-* [ ] A native Windows version. [In progress: see PR #298]
+* [X] A native Windows version. [In progress: see PR #298] (0.6.4)
 * [ ] Package versioning.
 * [X] Package manager. See the [morphopm repository](https://github.com/morpho-lang/morpho-morphopm)
 * [ ] Improved interface for stability eigenanalysis.
