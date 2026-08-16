@@ -86,5 +86,5 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 ## Defer or add to wish list
 
 * Plotting library
-* [ ] images 
-* [ ] multivectors
+* Images 
+* Multivectors
