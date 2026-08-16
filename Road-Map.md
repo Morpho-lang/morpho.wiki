@@ -50,7 +50,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 ## Modularization
 
 * [ ] Move functionals, and potentially the computational geometry library, into an extension.
-* [ ] Move non-core bundled modules (e.g. the VTK module) into extensions.
+* [ ] Move non-core bundled modules (e.g. the VTK module) into extensions. (0.6.5 begins to do this: some modules are deprecated, others will be maintained in parallel but use raises a warning)
 
 ## Minor Features
 
@@ -71,16 +71,16 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 
 ## Extensions
 
-* [ ] Plotting library; More sophisticated graphics.
+* [ ] Plotting library; More sophisticated graphics. (0.6.5 graphics rewrite)
 * [X] libcurl. Package available on the [morpho-curl repository](https://github.com/morpho-lang/morpho-curl)
 * [X] zeromq. Package available on the [morpho-zeromq repository](https://github.com/morpho-lang/morpho-zeromq)
-* [ ] images
+* [ ] images 
 * [ ] multivectors
 * [ ] GPU acceleration.
 
 ## Morphoview 
 
-* [ ] More flexible shading model.
-* [ ] Improve API to facilitate less bandwidth.
-* [ ] Interactivity using ZeroMQ.
+* [X] More flexible shading model. (0.6.5)
+* [X] Improve API to facilitate less bandwidth. (0.6.5)
+* [X] Interactivity using ZeroMQ. (0.6.5)
 * [ ] AR integration in morphoview or via separate app.
