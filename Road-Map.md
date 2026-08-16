@@ -83,7 +83,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [X] Interactivity using ZeroMQ. (0.6.5)
 * [ ] AR integration in morphoview or via separate app.
 
-## Defer or add to wish list
+## Future ideas (beyond the 0.6 series)
 
 * Plotting library
 * Images 
