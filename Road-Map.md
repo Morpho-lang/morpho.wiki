@@ -71,11 +71,9 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 
 ## Extensions
 
-* [ ] Plotting library; More sophisticated graphics. (0.6.5 graphics rewrite)
+* [X] More sophisticated graphics. (0.6.5 graphics rewrite)
 * [X] libcurl. Package available on the [morpho-curl repository](https://github.com/morpho-lang/morpho-curl)
 * [X] zeromq. Package available on the [morpho-zeromq repository](https://github.com/morpho-lang/morpho-zeromq)
-* [ ] images 
-* [ ] multivectors
 * [ ] GPU acceleration.
 
 ## Morphoview 
@@ -84,3 +82,9 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 * [X] Improve API to facilitate less bandwidth. (0.6.5)
 * [X] Interactivity using ZeroMQ. (0.6.5)
 * [ ] AR integration in morphoview or via separate app.
+
+## Defer or add to wish list
+
+* Plotting library
+* [ ] images 
+* [ ] multivectors
