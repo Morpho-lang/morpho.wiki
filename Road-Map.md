@@ -20,11 +20,11 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 ## Additional Features
 
 * [X] Complex matrices and other storage schemes. (0.6.4)
-* [ ] Extend Fields to enable complex matrices.
+* [X] Extend Fields to enable complex matrices. (0.6.5) 
 * [ ] Half-Edge mesh structure.
 * [X] Support for multiple types of element and discretization. (0.6.3)
 * [X] CG3 discretization. (0.6.4)
-* [ ] integrand() should return a Field.
+* [X] integrand() should return a Field. (0.6.5)
 * [X] Hessians. (0.6.4)
 * [ ] Support for parallelization.
 
@@ -49,13 +49,13 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 
 ## Modularization
 
-* [ ] Move functionals, and potentially the computational geometry library, into an extension.
+* [ ] Move functionals, and potentially the computational geometry library, into an extension. (0.6.5 modernizes the geometry library to allow this)
 * [ ] Move non-core bundled modules (e.g. the VTK module) into extensions. (0.6.5 begins to do this: some modules are deprecated, others will be maintained in parallel but use raises a warning)
 
 ## Minor Features
 
 * [X] Enable use of keywords as property and method labels. (0.6.2)
-* [ ] Star, closure and link methods for Selection.
+* [X] Star, closure and link methods for Selection. (0.6.5; included in meshtools module)
 
 ## Performance
 
