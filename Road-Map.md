@@ -21,7 +21,6 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 
 * [X] Complex matrices and other storage schemes. (0.6.4)
 * [X] Extend Fields to enable complex matrices. (0.6.5) 
-* [ ] Half-Edge mesh structure.
 * [X] Support for multiple types of element and discretization. (0.6.3)
 * [X] CG3 discretization. (0.6.4)
 * [X] integrand() should return a Field. (0.6.5)
@@ -50,7 +49,7 @@ Contributions are welcome! Please suggest desirable new features via the Issue t
 ## Modularization
 
 * [ ] Move functionals, and potentially the computational geometry library, into an extension. (0.6.5 modernizes the geometry library to allow this)
-* [ ] Move non-core bundled modules (e.g. the VTK module) into extensions. (0.6.5 begins to do this: some modules are deprecated, others will be maintained in parallel but use raises a warning)
+* [ ] Move non-core bundled modules (e.g. the VTK module) into extensions. (0.6.5 starts this process: some modules are deprecated, others will be maintained in parallel but use raises a warning)
 
 ## Minor Features
 
